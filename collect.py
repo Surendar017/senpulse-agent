@@ -1,6 +1,8 @@
+import json
 import feedparser
 from calendar import timegm
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 SOURCES = {
     "OpenAI": "https://openai.com/news/rss.xml",
@@ -10,7 +12,16 @@ SOURCES = {
     "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
 }
 
-cutoff = datetime.now(timezone.utc) - timedelta(hours=48)
+HOURS = 48
+HISTORY_FILE = Path("history.json")
+
+# Load the links used in earlier runs
+if HISTORY_FILE.exists():
+    used = set(json.loads(HISTORY_FILE.read_text(encoding="utf-8")))
+else:
+    used = set()
+
+cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS)
 
 for name, url in SOURCES.items():
     feed = feedparser.parse(url)
@@ -23,13 +34,17 @@ for name, url in SOURCES.items():
             continue
 
         published = datetime.fromtimestamp(timegm(time_parts), tz=timezone.utc)
-        if published > cutoff:
+        if published > cutoff and item.link not in used:
             print("-", item.title)
             print("  ", item.link)
+            used.add(item.link)
             shown += 1
 
         if shown == 3:
             break
 
     if shown == 0:
-        print("Nothing new in the last 48 hours")
+        print(f"Nothing new in the last {HOURS} hours")
+
+# Save the links for next time
+HISTORY_FILE.write_text(json.dumps(sorted(used), indent=2), encoding="utf-8")
