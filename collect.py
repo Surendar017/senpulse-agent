@@ -11,40 +11,31 @@ SOURCES = {
     "IEEE Spectrum": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
     "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
 }
-
 HOURS = 48
 HISTORY_FILE = Path("history.json")
 
-# Load the links used in earlier runs
-if HISTORY_FILE.exists():
-    used = set(json.loads(HISTORY_FILE.read_text(encoding="utf-8")))
-else:
-    used = set()
+def load_used():
+    if HISTORY_FILE.exists():
+        return set(json.loads(HISTORY_FILE.read_text(encoding="utf-8")))
+    return set()
 
-cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS)
+def mark_used(link):
+    used = load_used()
+    used.add(link)
+    HISTORY_FILE.write_text(json.dumps(sorted(used), indent=2), encoding="utf-8")
 
-for name, url in SOURCES.items():
-    feed = feedparser.parse(url)
-    print(f"\n=== {name} ({len(feed.entries)} items in feed) ===")
-    shown = 0
-
-    for item in feed.entries:
-        time_parts = item.get("published_parsed") or item.get("updated_parsed")
-        if not time_parts:
-            continue
-
-        published = datetime.fromtimestamp(timegm(time_parts), tz=timezone.utc)
-        if published > cutoff and item.link not in used:
-            print("-", item.title)
-            print("  ", item.link)
-            used.add(item.link)
-            shown += 1
-
-        if shown == 3:
-            break
-
-    if shown == 0:
-        print(f"Nothing new in the last {HOURS} hours")
-
-# Save the links for next time
-HISTORY_FILE.write_text(json.dumps(sorted(used), indent=2), encoding="utf-8")
+def get_new_stories():
+    used = load_used()
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=HOURS)
+    stories = []
+    for name, url in SOURCES.items():
+        for item in feedparser.parse(url).entries:
+            time_parts = item.get("published_parsed") or item.get("updated_parsed")
+            if not time_parts:
+                continue
+            published = datetime.fromtimestamp(timegm(time_parts), tz=timezone.utc)
+            if published > cutoff and item.link not in used:
+                stories.append({"source": name, "title": item.title,
+                                "summary": item.get("summary", ""), "link": item.link})
+                break   # one story from each source
+    return stories

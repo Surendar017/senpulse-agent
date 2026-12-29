@@ -1,0 +1,38 @@
+[
+  {
+    "headline": "Is the new Pixel Tag the best Android tracker?",
+    "caption": "Google launched the Pixel Tag hardware years after competitors like Apple and Tile. This matters because Google's tracking network, now called Find Hub, only launched in April 2024.",
+    "hashtags": [
+      "senpulse_tech",
+      "PixelTag",
+      "Google",
+      "TechNews"
+    ],
+    "source": "The Verge",
+    "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+  },
+  {
+    "headline": "Top 16 Startups From TechCrunch's Disrupt Startup Battlefield",
+    "caption": "TechCrunch\u2019s annual Startup Battlefield pitch contest draws thousands of applicants each year. The full list highlights the top 16 Startup Battlefield 200 selectees in e-commerce, retail, marketing, advertising, entertainment, and media. This matters because it showcases the specific qualities that make these chosen startups special.",
+    "hashtags": [
+      "#TechCrunch",
+      "#StartupBattlefield",
+      "#Startups",
+      "#Disrupt"
+    ],
+    "source": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+    "headline": "Citrix Discloses Breach and Urges Credential Reset",
+    "caption": "Citrix warned customers that attackers breached its Endpoint Management cloud service on Christmas Eve. The attackers stole sensitive data, including credentials and API keys. This matters because affected customers must now rotate their credentials to secure their systems.",
+    "hashtags": [
+      "Citrix",
+      "CyberSecurity",
+      "DataBreach",
+      "TechNews"
+    ],
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  }
+]
