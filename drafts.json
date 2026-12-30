@@ -34,5 +34,113 @@
     ],
     "source": "BleepingComputer",
     "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  {
+    "headline": "Trump's strikes on Cuba put energy shipping routes at risk",
+    "caption": "The Trump administration's attacks on Cuban military facilities this week raise questions about the security of major oil and gas shipping lanes. This matters because the US is the world's biggest exporter of liquefied natural gas, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
+    "hashtags": [
+      "#senpulse_tech",
+      "#energy",
+      "#shipping",
+      "#news"
+    ],
+    "source": "The Verge",
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+  },
+  {
+    "headline": "Meta's Private AI Picture Differs From Public Story",
+    "caption": "Meta has been selling a sunny story about AI. However, in private, its chief AI officer painted a different picture. This matters because it shows a contrast between public claims and private views.",
+    "hashtags": [
+      "Meta",
+      "AI",
+      "TechNews",
+      "SenpulseTech"
+    ],
+    "source": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+    "headline": "New BunkerBuster Linux flaw lets attackers bypass firewalls",
+    "caption": "A 12-year-old Linux kernel security flaw called BunkerBuster allows remote attackers to bypass host-based IPv6 firewall rules. This matters because it lets them reach internal or restricted network services like SSH even when external access is explicitly blocked.",
+    "hashtags": [
+      "#Linux",
+      "#CyberSecurity",
+      "#TechNews",
+      "#senpulse_tech"
+    ],
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+  },
+  {
+    "headline": "Meta AI Chief Predicts Future Without Human Work",
+    "caption": "Meta's AI chief Alexandr Wang spoke at a private event this year. He told startup founders that AI will outrun human capabilities. A recording obtained by The New York Times shows he made controversial remarks about humans. He also predicted a post-AI society where humans do not work. This matters because it shows how top tech leaders view the future of artificial intelligence and human labor.",
+    "hashtags": [
+      "#Meta",
+      "#ArtificialIntelligence",
+      "#TechNews",
+      "#FutureOfWork"
+    ],
+    "source": "The Verge",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+  },
+  {
+    "headline": "Our Favorite Scoops of 2026",
+    "caption": "We dug, we pestered, and we published our favorite scoops of 2026. This list covers cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. It matters because it highlights our top stories in these important fields.",
+    "hashtags": [
+      "#senpulse_tech",
+      "#TechNews",
+      "#Cybersecurity",
+      "#ArtificialIntelligence"
+    ],
+    "source": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+  },
+  {
+    "headline": "PaperCut Patches Seven Flaws Exploited in Zero-Day Attacks",
+    "caption": "PaperCut has released emergency security updates for its NG and MF print management software. The updates address seven flaws. Some of these flaws were exploited in attacks against internet-exposed servers. This matters because it fixes security issues in the software.",
+    "hashtags": [
+      "#PaperCut",
+      "#CyberSecurity",
+      "#TechNews",
+      "#SoftwareUpdate"
+    ],
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+  },
+  {
+    "headline": "Beats Powerbeats Pro 2 Drop to a New Low Price",
+    "caption": "The Beats Powerbeats Pro 2 fitness earbuds have dropped to a new low price. Through December 31st, you can purchase the black-and-gray model for $169.99 at Best Buy. This marks an $80 discount, and other colors are also on sale. If getting more exercise is on your New Year's resolutions list, you can pick up these earbuds before the sale ends.",
+    "hashtags": [
+      "#Beats",
+      "#PowerbeatsPro2",
+      "#TechDeals",
+      "#BestBuy"
+    ],
+    "source": "The Verge",
+    "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
+  },
+  {
+    "headline": "XPeng CEO Expects Humanoid Robots to Outprofit Its Cars",
+    "caption": "XPeng founder and CEO He Xiaopeng shared his expectations with TechCrunch. He expects the company's humanoid robotics business to generate more profit than its automotive business. He anticipates this change will happen within three to four years.",
+    "hashtags": [
+      "#XPeng",
+      "#HumanoidRobots",
+      "#Robotics",
+      "#TechNews"
+    ],
+    "source": "TechCrunch",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+  },
+  {
+    "headline": "Hackers Exploit Critical Flaw in ByteDance's UI-TARS AI Agent",
+    "caption": "A critical vulnerability named CVE-2026-81735 has been discovered in UI-TARS. UI-TARS is an open-source AI agent project by ByteDance. Hackers are currently exploiting this flaw in real attacks. This issue allows attackers to execute commands without any authentication.",
+    "hashtags": [
+      "#ByteDance",
+      "#Cybersecurity",
+      "#UITARS",
+      "#TechNews"
+    ],
+    "source": "BleepingComputer",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
   }
 ]

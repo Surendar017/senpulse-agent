@@ -30,7 +30,8 @@ Summary: {story['summary']}
 
 Return JSON with these fields:
 headline (maximum 10 words),
-caption (2 or 3 sentences, including why it matters),
+caption (the most important details in 3 to 5 short sentences, then why it matters; if the summary has few details, keep it short and do not guess, The headline must not claim more than the summary says.
+For "why it matters", say who is affected and what they should do, only if the summary supports it. Do not use filler.),
 hashtags (a list of 4)
 """
     post = None
